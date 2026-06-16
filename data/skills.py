@@ -1,0 +1,30 @@
+# data/skills.py
+
+SKILLS_DB = [
+    "Python",
+    "Java",
+    "C++",
+    "SQL",
+    "MySQL",
+    "PostgreSQL",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Flask",
+    "Django",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Linux",
+    "AWS",
+    "Machine Learning",
+    "Deep Learning",
+    "TensorFlow",
+    "Pandas",
+    "NumPy",
+    "Data Analysis",
+    "Power BI",
+    "Excel"
+]
